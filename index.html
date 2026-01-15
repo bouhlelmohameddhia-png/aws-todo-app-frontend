@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire de Tâches</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Mes Tâches</h1>
+            <p>Restez organisé et productif</p>
+        </header>
+        
+        <div class="input-group">
+            <input type="text" id="taskInput" placeholder="Ajouter une nouvelle tâche..." autocomplete="off">
+            <button id="addTaskBtn">Ajouter</button>
+        </div>
+
+        <ul id="taskList" class="task-list">
+            <!-- Les tâches seront ajoutées ici dynamiquement -->
+        </ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
